@@ -31,3 +31,17 @@ main {
 .navbar li {
     float: left;
 }
+h2{
+    text-align: left;
+    margin-right: 10pt;
+    margin-left: 10pt;
+}
+main{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+main p{
+    margin-top: 10pt;
+    margin-bottom: 10pt;
+    margin-left: 30pt;
+    margin-right: 30pt;
+}
