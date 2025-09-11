@@ -1,0 +1,33 @@
+body {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+main {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif margin-left: 15px;
+    margin-right: 15px;
+}
+
+.navbar ul {
+    list-style-type: none;
+    background-color: crimson;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar a:hover {
+    background-color: hsl(0, 0%, 15%);
+}
+
+.navbar li {
+    float: left;
+}
